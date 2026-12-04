@@ -1,0 +1,32 @@
+# Lyft busy scan, Thu Dec 3, 2026, 6 PM (after 11 PM window)
+
+Weather first: NOT cold. Warm, humid, and breezy all night, feels like 83 to 87F. Miami Beach 80F at 11 PM, feels 87F, the warmest spot, gusts to 21 mph. Boynton Beach home base 80F, feels 86F. West Palm Beach 78F, feels about 82F overnight. Rain chance only 2 to 4 percent at 11 PM, up to 19 percent by 4 AM in Boynton. East breeze 7 to 13 mph. Only alert is a Rip Current Statement for the beaches, no driving impact. No weather push: no rain surge, no cold snap. Demand tonight has to come from events, not weather.
+
+Tonight is a PEAK night, not a normal Thursday. Art Basel VIP preview day 2, the biggest club night of Basel week, plus Usher and Chris Brown at Hard Rock Stadium in front of about 65,000. The money after 11 PM is all Miami-Dade. Palm Beach County is quiet after 11 PM except Clematis bar spillover.
+
+1. Downtown Miami 11th St, Club Space + E11EVEN + Ground + Floyd. Busy 11 PM to Friday afternoon, peak 2 to 5 AM. Club Space Paradise with Jamie Jones, doors 11 PM, runs to Friday 8 PM, from $30. E11EVEN with T.I. live, The Ground salute b2b HAAi to 7 AM, Floyd from $25. Four rooms in one block, the longest egress window of the night. Long trips to Miami Beach hotels and north up I-95. NOTE: Club Space is normally closed Thursdays; tonight is Basel-only programming, confirmed on DICE/InList, not the normal schedule.
+2. Hard Rock Stadium, Miami Gardens. Busy 11 PM to midnight ONLY, then dead. Usher and Chris Brown, show ends about 11 PM, about 65,000 people out at once. The single biggest rideshare wave of the night and the best long-trip source: stadium to Broward and Palm Beach is $20+ easily. Do not sit here past midnight.
+3. LIV Nightclub, Fontainebleau, Miami Beach. Busy 11:30 PM to 5 AM, peak 1 to 4 AM, main egress 4:30 to 5 AM. Prospa headlines, doors 11:30 PM, GA from $90. Long trips to Downtown, Brickell, and north.
+4. Factory Town, Hialeah. Busy 10 PM to 6 AM, main egress 4 to 6 AM. Diplo b2b BLOND:ISH, Carlita, Tiga, five stages, from $70, no on-site parking so the crowd leans hard on rideshare. Long rides to Miami Beach, Downtown, Wynwood, and north.
+5. Wynwood, Miami. Busy 11 PM to 3 AM, peak 11 PM to 2 AM. Sable WhoMadeWho 9 PM to 3 AM ($83), Upside 9 PM to 3 AM, La Otra Guy J 10 PM ($35). Mostly short trips inside Wynwood and to Brickell and Downtown.
+6. South Beach, Miami Beach. Busy 11:30 PM to 5 AM, peak 11:30 PM to 3 AM. Queen Volkoder 11:30 PM to 3:30 AM ($30), Do Not Sit Nandu b2b Nico Morano to 5 AM, Shelborne Chromeo DJ set to midnight. Mostly short trips on the Beach.
+7. MIA Airport. Busy 11:15 PM to 1 AM, thin tail to about 3 AM. 21 arrivals 11 PM to 3 AM: 6 flights 11:16 to 11:59 PM, then the night's biggest cluster, 11 flights 12:02 to 12:57 AM. Last passenger arrival 2:50 AM from Bogota. International-heavy, so riders need cars. Long airport runs north.
+8. FLL Airport. Busy 11 to 11:58 PM ONLY, dead after 1 AM. Densest single hour anywhere: 14 arrivals land 11:01 to 11:58 PM. Last passenger 12:49 AM from Tampa, then nothing until 5 AM. Do not stay past about 1 AM. Long runs north to Boca, Delray, and West Palm Beach.
+9. Clematis Street, West Palm Beach. Best north option after 11 PM, but thin. Tree lighting (Sandi) 6 to 10 PM ends before the window; after 11 PM it is bar spillover only, bars to 3 AM. Best 11 PM to 1 AM. Short hops mostly.
+10. ZeyZey / Little River, Miami. Warm 11 PM to 1 AM. ZeyZey Rochelle Jordan 8 PM to 3 AM (from about $41), Little River Studios Francis Mercier 8 PM (from about $65). Smaller rooms, early egress.
+11. Las Olas Boulevard, Fort Lauderdale. Moderate, fades midnight to 1 AM. American Social DJ to 2 AM. Best 10 PM to midnight.
+12. Hialeah Park, Hialeah. Egress only, 11 to 11:30 PM. III Points Latin Mafia ends about 11 PM. Then dead.
+
+Dead, skip tonight: PBI Airport (zero arrivals after 11 PM, last flight 8:34 PM); Mizner Park Boca (dead, Holiday Pops is Saturday); Delray Atlantic Ave (thin Thursday, no anchor, tree lighting was Dec 1); Hollywood Boardwalk (bandshell ends 9 PM, bars close 10 to 11 PM); Brickell (no headliner confirmed tonight); Faena Beach (installations close 9 PM, no late club tonight).
+
+Also in Miami, not ranked separately: Jolene Sound Room, Afterjam with Jamback, 10 PM to 4 AM, from $17. Heat vs Wizards 7:30 PM at Kaseya Center, egress about 10 to 10:30 PM, just before the window. No Panthers game (away in Toronto), no Inter Miami game (season over).
+
+Least bad if staying north: FLL airport for the 11 PM bank, then Clematis Street for the late bar crowd. The real money after 11 PM is Downtown Miami 11th St, Hard Rock Stadium at 11 PM sharp, LIV, and Factory Town.
+
+Sources: weather worker (weather.com hourly, checked ~6 PM) plus events worker (AXS, SeatGeek, DICE, Ticketmaster, InList) plus nightlife worker (venue hours, wpb.org, clematisstreet.org) plus airports worker (FlightAware scheduled-arrivals boards, all pages fetched) plus Miami sweep worker (DICE, Bandsintown, miamiandbeaches.com, artweekguide). All checked Dec 3 around 6 PM.
+
+## #1 DECISION (main agent, Dec 3 06:35 EST)
+Conflict: events worker #1 Hard Rock Stadium (Usher & Chris Brown, 65k, egress 11pm-midnight); Miami sweep #1 Downtown 11th St block; nightlife worker #1 South Beach.
+Decision: #1 = Downtown Miami 11th St block (Club Space / E11EVEN / Ground / Floyd). Tie-break, same as Dec 2: the map covers the whole night after 11pm, not one burst. The stadium is a single 11pm-midnight wave then dead; the 11th St block runs all night to Friday afternoon and covers the deep-night window 2-5am when everything else is done. Stadium is #2, essentially tied for the 11pm hour, and the best long-trip play at 11pm sharp. State both plainly, do not hide the tie.
+Club Space conflict resolved: nightlife worker cited mio.travel "closed Thursdays" (normal schedule) vs artweekguide listing a Basel party. Events + Miami sweep confirmed via DICE/InList/miamiandbeaches that Space is open tonight for Basel (Paradise/Jamie Jones, to Fri 8pm, from $30). Basel overrides the normal schedule, same as Dec 2 Beltools on a Wednesday. Space counts.
+Note: an earlier draft of this report file (written 23:02, author unclear) was replaced — it had wrong airport counts (43 FLL / 53 MIA arrivals vs the FlightAware boards' 20 / 21) and unverified claims (Diplo set times, STORY/DAER closed, free Beach trolleys, MacArthur lane work). This version is grounded in the five worker receipts.
