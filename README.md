@@ -1,3 +1,11 @@
+## Status: RETIRED — Dec 3, 2026
+
+Git-FED retired the rideshare gig map on Dec 3, 2026. The Muse Space (`rideshare-gig-map`) and the local HTML file were deleted after this final update. This repo is the frozen archive of the last map: **Thu Dec 3, 2026, after 11pm EST — #1 Downtown Miami 11th St**. The map is no longer updated.
+
+The same information continues as text in the nightly Lyft drive briefing and the after-11pm Lyft busy scan.
+
+Live copies frozen at Dec 3: GitLab Pages https://museai-gig-map-92cc0f.gitlab.io/ and Cloudflare Pages https://museai-gig-map.pages.dev (both still serve the Dec 3 map unless removed).
+
 ![MuseAi Gig Map](https://capsule-render.vercel.app/api?type=waving&color=0:ff2d2d,100:ff7a18&height=180&section=header&text=MuseAi%20Gig%20Map&fontSize=48&fontColor=ffffff)
 
 # MuseAi Gig Map
