@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rideshare Gig Map — South Florida, Wed Dec 2 2026 Night</title>
+<title>Rideshare Gig Map — South Florida, Thu Dec 3 2026 Night</title>
 <!-- Real map, two layers: (1) a drawn street map (SVG, inline, paints instantly, looks like a real map) underneath; (2) Leaflet + OpenStreetMap tiles (no API key, NOT CARTO) loaded ASYNC at end of body on top, with a transparent background so the drawn map shows through if tiles fail. Nothing external is in <head>, nothing parser-blocking. -->
 <style>
 *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0a1628;color:#fff;line-height:1.35}
@@ -120,41 +120,39 @@ footer{padding:20px 6vw;color:#cfe3ff}
 <g id="homeMarker"><path d="M716.9,151.3 l3.5,7 7.5,1 -5.5,5.5 1.5,7.5 -7,-3.5 -7,3.5 1.5,-7.5 -5.5,-5.5 7.5,-1 Z" fill="#ffc400" stroke="#8a6d00" stroke-width="1"/><text x="730.9" y="167.3" fill="#3c4a5a" font-size="12" font-weight="800" style="paint-order:stroke;stroke:#f2efe9;stroke-width:3px;">HOME Boynton Beach</text></g>
 <g id="fallbackZones">
 <g class="zone-svg pulse" data-zone="spot1" onclick="showZone('spot1')"><circle cx="459.2" cy="618.0" r="48" fill="#ff2d2d" fill-opacity="0.6" stroke="#ff2d2d" stroke-width="2.5"/><text x="459.2" y="618.0" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">1</text></g>
+<g class="zone-svg " data-zone="spot2" onclick="showZone('spot2')"><circle cx="358.1" cy="512.5" r="36" fill="#ff2d2d" fill-opacity="0.6" stroke="#ff2d2d" stroke-width="2.5"/><text x="358.1" y="512.5" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">2</text></g>
 <line x1="617.0" y1="597.8" x2="635.0" y2="572.8" stroke="#3c4a5a" stroke-width="1.5" stroke-dasharray="3 2"/>
 <circle cx="617.0" cy="597.8" r="4" fill="#ff2d2d" stroke="#fff" stroke-width="1.5"/>
-<g class="zone-svg" data-zone="spot2" onclick="showZone('spot2')"><circle cx="635.0" cy="572.8" r="36" fill="#ff2d2d" fill-opacity="0.6" stroke="#ff2d2d" stroke-width="2.5"/><text x="635.0" y="572.8" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">2</text></g>
-<g class="zone-svg" data-zone="spot3" onclick="showZone('spot3')"><circle cx="315.8" cy="598.1" r="30" fill="#ff7a00" fill-opacity="0.6" stroke="#ff7a00" stroke-width="2.5"/><text x="315.8" y="598.1" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">3</text></g>
-<line x1="614.8" y1="604.2" x2="642.8" y2="634.2" stroke="#3c4a5a" stroke-width="1.5" stroke-dasharray="3 2"/>
-<circle cx="614.8" cy="604.2" r="4" fill="#ff7a00" stroke="#fff" stroke-width="1.5"/>
-<g class="zone-svg" data-zone="spot4" onclick="showZone('spot4')"><circle cx="642.8" cy="634.2" r="30" fill="#ff7a00" fill-opacity="0.6" stroke="#ff7a00" stroke-width="2.5"/><text x="642.8" y="634.2" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">4</text></g>
+<g class="zone-svg " data-zone="spot3" onclick="showZone('spot3')"><circle cx="635.0" cy="572.8" r="30" fill="#ff2d2d" fill-opacity="0.6" stroke="#ff2d2d" stroke-width="2.5"/><text x="635.0" y="572.8" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">3</text></g>
+<g class="zone-svg " data-zone="spot4" onclick="showZone('spot4')"><circle cx="315.8" cy="598.1" r="30" fill="#ff7a00" fill-opacity="0.6" stroke="#ff7a00" stroke-width="2.5"/><text x="315.8" y="598.1" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">4</text></g>
 <line x1="440.4" y1="609.8" x2="412.4" y2="581.8" stroke="#3c4a5a" stroke-width="1.5" stroke-dasharray="3 2"/>
-<circle cx="440.4" cy="609.8" r="4" fill="#ffc400" stroke="#fff" stroke-width="1.5"/>
-<g class="zone-svg" data-zone="spot5" onclick="showZone('spot5')"><circle cx="412.4" cy="581.8" r="24" fill="#ffc400" fill-opacity="0.6" stroke="#ffc400" stroke-width="2.5"/><text x="412.4" y="581.8" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">5</text></g>
-<g class="zone-svg" data-zone="spot6" onclick="showZone('spot6')"><circle cx="578.8" cy="442.7" r="24" fill="#ffc400" fill-opacity="0.6" stroke="#ffc400" stroke-width="2.5"/><text x="578.8" y="442.7" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">6</text></g>
+<circle cx="440.4" cy="609.8" r="4" fill="#ff7a00" stroke="#fff" stroke-width="1.5"/>
+<g class="zone-svg " data-zone="spot5" onclick="showZone('spot5')"><circle cx="412.4" cy="581.8" r="24" fill="#ff7a00" fill-opacity="0.6" stroke="#ff7a00" stroke-width="2.5"/><text x="412.4" y="581.8" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">5</text></g>
 <line x1="597.4" y1="621.2" x2="602.4" y2="663.2" stroke="#3c4a5a" stroke-width="1.5" stroke-dasharray="3 2"/>
 <circle cx="597.4" cy="621.2" r="4" fill="#ffc400" stroke="#fff" stroke-width="1.5"/>
-<g class="zone-svg" data-zone="spot7" onclick="showZone('spot7')"><circle cx="602.4" cy="663.2" r="24" fill="#ffc400" fill-opacity="0.6" stroke="#ffc400" stroke-width="2.5"/><text x="602.4" y="663.2" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">7</text></g>
-<line x1="424.6" y1="574.4" x2="485.0" y2="540.0" stroke="#3c4a5a" stroke-width="1.5" stroke-dasharray="3 2"/>
-<circle cx="424.6" cy="574.4" r="4" fill="#ffc400" stroke="#fff" stroke-width="1.5"/>
-<g class="zone-svg" data-zone="spot8" onclick="showZone('spot8')"><circle cx="485.0" cy="540.0" r="24" fill="#ffc400" fill-opacity="0.6" stroke="#ffc400" stroke-width="2.5"/><text x="485.0" y="540.0" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">8</text></g>
-<g class="zone-svg" data-zone="spot9" onclick="showZone('spot9')"><circle cx="269.8" cy="660.9" r="18" fill="#d9c25a" fill-opacity="0.6" stroke="#d9c25a" stroke-width="2.5"/><text x="269.8" y="660.9" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">9</text></g>
-<g class="zone-svg" data-zone="spot10" onclick="showZone('spot10')"><circle cx="767.7" cy="52.2" r="18" fill="#d9c25a" fill-opacity="0.6" stroke="#d9c25a" stroke-width="2.5"/><text x="767.7" y="52.2" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">10</text></g>
-<g class="zone-svg" data-zone="spot11" onclick="showZone('spot11')"><circle cx="735.7" cy="205.8" r="18" fill="#d9c25a" fill-opacity="0.6" stroke="#d9c25a" stroke-width="2.5"/><text x="735.7" y="205.8" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">11</text></g>
-<g class="zone-svg" data-zone="spot12" onclick="showZone('spot12')"><circle cx="573.8" cy="415.0" r="18" fill="#d9c25a" fill-opacity="0.6" stroke="#d9c25a" stroke-width="2.5"/><text x="573.8" y="415.0" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">12</text></g>
+<g class="zone-svg " data-zone="spot6" onclick="showZone('spot6')"><circle cx="602.4" cy="663.2" r="24" fill="#ffc400" fill-opacity="0.6" stroke="#ffc400" stroke-width="2.5"/><text x="602.4" y="663.2" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">6</text></g>
+<g class="zone-svg " data-zone="spot7" onclick="showZone('spot7')"><circle cx="268.6" cy="611.7" r="24" fill="#ffc400" fill-opacity="0.6" stroke="#ffc400" stroke-width="2.5"/><text x="268.6" y="611.7" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">7</text></g>
+<g class="zone-svg " data-zone="spot8" onclick="showZone('spot8')"><circle cx="578.8" cy="442.7" r="24" fill="#ffc400" fill-opacity="0.6" stroke="#ffc400" stroke-width="2.5"/><text x="578.8" y="442.7" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">8</text></g>
+<g class="zone-svg " data-zone="spot9" onclick="showZone('spot9')"><circle cx="767.7" cy="52.2" r="18" fill="#d9c25a" fill-opacity="0.6" stroke="#d9c25a" stroke-width="2.5"/><text x="767.7" y="52.2" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">9</text></g>
+<line x1="466.3" y1="584.4" x2="505.0" y2="545.0" stroke="#3c4a5a" stroke-width="1.5" stroke-dasharray="3 2"/>
+<circle cx="466.3" cy="584.4" r="4" fill="#d9c25a" stroke="#fff" stroke-width="1.5"/>
+<g class="zone-svg " data-zone="spot10" onclick="showZone('spot10')"><circle cx="505.0" cy="545.0" r="18" fill="#d9c25a" fill-opacity="0.6" stroke="#d9c25a" stroke-width="2.5"/><text x="505.0" y="545.0" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">10</text></g>
+<g class="zone-svg " data-zone="spot11" onclick="showZone('spot11')"><circle cx="573.8" cy="415.0" r="18" fill="#d9c25a" fill-opacity="0.6" stroke="#d9c25a" stroke-width="2.5"/><text x="573.8" y="415.0" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">11</text></g>
+<g class="zone-svg " data-zone="spot12" onclick="showZone('spot12')"><circle cx="296.1" cy="499.9" r="18" fill="#d9c25a" fill-opacity="0.6" stroke="#d9c25a" stroke-width="2.5"/><text x="296.1" y="499.9" dy="0.35em" text-anchor="middle" fill="#fff" font-size="16" font-weight="800" style="paint-order:stroke;stroke:#0a1628;stroke-width:3px;">12</text></g>
 <g class="zone-svg" data-zone="dead1"><circle cx="694.3" cy="66.5" r="14" fill="#7a8a99" fill-opacity="0.15" stroke="#7a8a99" stroke-width="2" stroke-dasharray="5 4"/><text x="694.3" y="44.5" text-anchor="middle" fill="#5a6b7d" font-size="10" font-weight="700" style="paint-order:stroke;stroke:#f2efe9;stroke-width:2px;">DEAD</text><text x="694.3" y="66.5" dy="0.35em" text-anchor="middle" fill="#5a6b7d" font-size="12" font-weight="700">X</text></g>
 <g class="zone-svg" data-zone="dead2"><circle cx="698.3" cy="271.3" r="14" fill="#7a8a99" fill-opacity="0.15" stroke="#7a8a99" stroke-width="2" stroke-dasharray="5 4"/><text x="698.3" y="249.3" text-anchor="middle" fill="#5a6b7d" font-size="10" font-weight="700" style="paint-order:stroke;stroke:#f2efe9;stroke-width:2px;">DEAD</text><text x="698.3" y="271.3" dy="0.35em" text-anchor="middle" fill="#5a6b7d" font-size="12" font-weight="700">X</text></g>
-<line x1="702.7" y1="273.0" x2="727.7" y2="298.0" stroke="#5a6b7d" stroke-width="1.5" stroke-dasharray="3 2"/>
-<g class="zone-svg" data-zone="dead3"><circle cx="727.7" cy="298.0" r="14" fill="#7a8a99" fill-opacity="0.15" stroke="#7a8a99" stroke-width="2" stroke-dasharray="5 4"/><text x="727.7" y="276.0" text-anchor="middle" fill="#5a6b7d" font-size="10" font-weight="700" style="paint-order:stroke;stroke:#f2efe9;stroke-width:2px;">DEAD</text><text x="727.7" y="298.0" dy="0.35em" text-anchor="middle" fill="#5a6b7d" font-size="12" font-weight="700">X</text></g>
+<g class="zone-svg" data-zone="dead3"><circle cx="735.7" cy="205.8" r="14" fill="#7a8a99" fill-opacity="0.15" stroke="#7a8a99" stroke-width="2" stroke-dasharray="5 4"/><text x="735.7" y="183.8" text-anchor="middle" fill="#5a6b7d" font-size="10" font-weight="700" style="paint-order:stroke;stroke:#f2efe9;stroke-width:2px;">DEAD</text><text x="735.7" y="205.8" dy="0.35em" text-anchor="middle" fill="#5a6b7d" font-size="12" font-weight="700">X</text></g>
 <g class="zone-svg" data-zone="dead4"><circle cx="631.7" cy="478.8" r="14" fill="#7a8a99" fill-opacity="0.15" stroke="#7a8a99" stroke-width="2" stroke-dasharray="5 4"/><text x="631.7" y="456.8" text-anchor="middle" fill="#5a6b7d" font-size="10" font-weight="700" style="paint-order:stroke;stroke:#f2efe9;stroke-width:2px;">DEAD</text><text x="631.7" y="478.8" dy="0.35em" text-anchor="middle" fill="#5a6b7d" font-size="12" font-weight="700">X</text></g>
 <line x1="464.6" y1="631.0" x2="429.6" y2="666.0" stroke="#5a6b7d" stroke-width="1.5" stroke-dasharray="3 2"/>
 <g class="zone-svg" data-zone="dead5"><circle cx="429.6" cy="666.0" r="14" fill="#7a8a99" fill-opacity="0.15" stroke="#7a8a99" stroke-width="2" stroke-dasharray="5 4"/><text x="429.6" y="644.0" text-anchor="middle" fill="#5a6b7d" font-size="10" font-weight="700" style="paint-order:stroke;stroke:#f2efe9;stroke-width:2px;">DEAD</text><text x="429.6" y="666.0" dy="0.35em" text-anchor="middle" fill="#5a6b7d" font-size="12" font-weight="700">X</text></g>
-<g class="zone-svg" data-zone="dead6" onclick="showDead({key:'dead6', name:'MIA Airport', lat:25.795, lng:-80.27912, why:'Quiet 11pm-2:40am, do not stage'})"><circle cx="268.6" cy="611.7" r="14" fill="#7a8a99" fill-opacity="0.15" stroke="#7a8a99" stroke-width="2" stroke-dasharray="5 4"/><text x="268.6" y="589.7" text-anchor="middle" fill="#5a6b7d" font-size="10" font-weight="700" style="paint-order:stroke;stroke:#f2efe9;stroke-width:2px;">DEAD</text><text x="268.6" y="611.7" dy="0.35em" text-anchor="middle" fill="#5a6b7d" font-size="12" font-weight="700">X</text></g>
+<line x1="614.8" y1="604.2" x2="660.0" y2="640.0" stroke="#5a6b7d" stroke-width="1.5" stroke-dasharray="3 2"/>
+<g class="zone-svg" data-zone="dead6" onclick="showDead({key:'dead6', name:'Faena Beach', lat:25.80741, lng:-80.12334, why:'Installations close 9pm, no late club tonight'})"><circle cx="660.0" cy="640.0" r="14" fill="#7a8a99" fill-opacity="0.15" stroke="#7a8a99" stroke-width="2" stroke-dasharray="5 4"/><text x="660.0" y="618.0" text-anchor="middle" fill="#5a6b7d" font-size="10" font-weight="700" style="paint-order:stroke;stroke:#f2efe9;stroke-width:2px;">DEAD</text><text x="660.0" y="640.0" dy="0.35em" text-anchor="middle" fill="#5a6b7d" font-size="12" font-weight="700">X</text></g>
 </g></svg>
 <div id="realMap" aria-label="Real street map, OpenStreetMap tiles"></div>
 </div>
 <div id="zonePopup" aria-hidden="true"></div>
 </section>
-<div class="banner"><div>GO HERE FIRST — WED DEC 2, 2026, AFTER 11PM</div><h1><span>#1 Downtown Miami</span> 11th St — Club Space + E11EVEN</h1><p>Club Space Beltools 11pm through Thursday afternoon, $36, peak 2-5 AM. E11EVEN with Diplo, 11pm. Biggest red circle. Lyft + Uber, long trips $20+ only. Home base Boynton Beach.</p><p>Also in Miami (not ranked separately): ZeyZey — SG Lewis 7 PM, $38, with LP Giobbi.</p></div>
+<div class="banner"><div>GO HERE FIRST — THU DEC 3, 2026, AFTER 11PM</div><h1><span>#1 Downtown Miami</span> 11th St — Club Space + E11EVEN + Ground + Floyd</h1><p>Club Space Paradise with Jamie Jones, 11pm to Friday 8pm, from $30, peak 2-5 AM. E11EVEN with T.I., The Ground and Floyd same block. Biggest red circle. Lyft + Uber, long trips $20+ only. Home base Boynton Beach.</p><p>Also in Miami (not ranked separately): Jolene Sound Room — Afterjam with Jamback, 10pm-4am, from $17.</p></div>
 <div class="controls" role="group" aria-label="Time and lens controls">
 <button type="button" id="t11" onclick="setTime('t11')">11 PM</button>
 <button type="button" id="t12" onclick="setTime('t12')">MIDNIGHT</button>
@@ -164,16 +162,16 @@ footer{padding:20px 6vw;color:#cfe3ff}
 </div>
 <div id="status">11:00 PM - Night starting, egress bursts and peak starting</div>
 <p class="legend">Real street map: OpenStreetMap tiles, no API key. Red = hottest. #1 is the biggest pulsing red circle. Blue-grey dashed = DEAD, skip it. If tiles fail, the drawn street map underneath shows instead, never a blank box. <a href="https://maps.google.com/maps?q=26.0,-80.5&amp;z=8" target="_blank" rel="noopener">Open South Florida in Google Maps</a></p>
-<div class="weather">Warm and humid, 78°F, feels 83°F. No rain tonight, rain chance 2% after 10 PM.</div>
+<div class="weather">Warm and humid, 80°F, feels 86°F. Breezy east wind, gusts to 21 mph on the beach. Rain chance 2-4% at 11pm, up to 19% by 4am. No cold, no rain surge — demand comes from events, not weather.</div>
 
 <article class="band band-red" data-spot="spot1" data-heat="5">
   <div class="band-rank">1</div>
-  <h3>Downtown Miami 11th St, Club Space + E11EVEN</h3>
+  <h3>Downtown Miami 11th St — Club Space + E11EVEN + Ground + Floyd</h3>
   <p class="band-city">Miami</p>
   <p class="band-heat">Heat: 5/5 <span class="heat-dots">★★★★★</span></p>
-  <p class="band-reason">Club Space Beltools 11pm through Thursday afternoon, $36. E11EVEN with Diplo, 11pm.</p>
-  <p class="band-peak">Peak: 2–5 AM</p>
-  <p class="band-close">Closes: Thursday afternoon / E11EVEN 24h</p>
+  <p class="band-reason">Space Paradise Jamie Jones 11pm to Fri 8pm, from $30. E11EVEN with T.I., Ground salute b2b HAAi to 7am, Floyd from $25</p>
+  <p class="band-peak">Peak: 11pm-8am+</p>
+  <p class="band-close">Closes: Space Fri 8pm; E11EVEN 24h</p>
   <p class="band-long">Long-trip $20+: YES</p>
   <span class="data-note" data-note="spot1"></span>
   <div class="band-links">
@@ -184,60 +182,60 @@ footer{padding:20px 6vw;color:#cfe3ff}
 
 <article class="band band-red" data-spot="spot2" data-heat="5">
   <div class="band-rank">2</div>
-  <h3>LIV Nightclub Fontainebleau</h3>
-  <p class="band-city">Miami Beach</p>
+  <h3>Hard Rock Stadium</h3>
+  <p class="band-city">Miami Gardens</p>
   <p class="band-heat">Heat: 5/5 <span class="heat-dots">★★★★★</span></p>
-  <p class="band-reason">John Summit, doors 11:30pm, tickets from $179. Queen, MILA, Mynt, Clevelander same zone.</p>
-  <p class="band-peak">Peak: 1–4 AM, busy 11:30 PM–5 AM</p>
-  <p class="band-close">Closes: 5am, egress 4–5 AM</p>
+  <p class="band-reason">Usher & Chris Brown, about 65,000, show ends about 11pm, egress 11pm-midnight</p>
+  <p class="band-peak">Peak: 11pm-midnight</p>
+  <p class="band-close">Closes: Done about midnight</p>
   <p class="band-long">Long-trip $20+: YES</p>
   <span class="data-note" data-note="spot2"></span>
+  <div class="band-links">
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.958,-80.2389" target="_blank" rel="noopener">Google Maps</a>
+    <a href="https://waze.com/ul?ll=25.958,-80.2389&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+  </div>
+</article>
+
+<article class="band band-red" data-spot="spot3" data-heat="5">
+  <div class="band-rank">3</div>
+  <h3>LIV Nightclub — Fontainebleau</h3>
+  <p class="band-city">Miami Beach</p>
+  <p class="band-heat">Heat: 5/5 <span class="heat-dots">★★★★★</span></p>
+  <p class="band-reason">Prospa, doors 11:30pm, GA from $90, to 5am</p>
+  <p class="band-peak">Peak: 1-4am, egress 4:30-5am</p>
+  <p class="band-close">Closes: 5am</p>
+  <p class="band-long">Long-trip $20+: YES</p>
+  <span class="data-note" data-note="spot3"></span>
   <div class="band-links">
     <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.81792,-80.12235" target="_blank" rel="noopener">Google Maps</a>
     <a href="https://waze.com/ul?ll=25.81792,-80.12235&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
   </div>
 </article>
 
-<article class="band band-orange" data-spot="spot3" data-heat="4">
-  <div class="band-rank">3</div>
+<article class="band band-orange" data-spot="spot4" data-heat="4">
+  <div class="band-rank">4</div>
   <h3>Factory Town</h3>
   <p class="band-city">Miami</p>
   <p class="band-heat">Heat: 4/5 <span class="heat-dots">★★★★☆</span></p>
-  <p class="band-reason">Factory Basel 10pm–6am, five stages, $58, no on-site parking.</p>
-  <p class="band-peak">Peak: 10pm–6am</p>
-  <p class="band-close">Closes: 6am, egress 3–6 AM</p>
-  <p class="band-long">Long-trip $20+: YES</p>
-  <span class="data-note" data-note="spot3"></span>
-  <div class="band-links">
-    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.81746,-80.25790" target="_blank" rel="noopener">Google Maps</a>
-    <a href="https://waze.com/ul?ll=25.81746,-80.25790&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
-  </div>
-</article>
-
-<article class="band band-orange" data-spot="spot4" data-heat="4">
-  <div class="band-rank">4</div>
-  <h3>Faena Beach</h3>
-  <p class="band-city">Miami Beach</p>
-  <p class="band-heat">Heat: 4/5 <span class="heat-dots">★★★★☆</span></p>
-  <p class="band-reason">Major Lazer 6–11pm, egress 11pm–midnight only.</p>
-  <p class="band-peak">Peak: 11pm–midnight</p>
-  <p class="band-close">Closes: 11pm</p>
+  <p class="band-reason">Factory Basel, Diplo b2b BLOND:ISH, 10pm-6am, from $70, no on-site parking</p>
+  <p class="band-peak">Peak: 10pm-6am</p>
+  <p class="band-close">Closes: 6am, egress 4-6am</p>
   <p class="band-long">Long-trip $20+: YES</p>
   <span class="data-note" data-note="spot4"></span>
   <div class="band-links">
-    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.80741,-80.12334" target="_blank" rel="noopener">Google Maps</a>
-    <a href="https://waze.com/ul?ll=25.80741,-80.12334&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.81746,-80.2579" target="_blank" rel="noopener">Google Maps</a>
+    <a href="https://waze.com/ul?ll=25.81746,-80.2579&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
   </div>
 </article>
 
-<article class="band band-amber" data-spot="spot5" data-heat="3">
+<article class="band band-orange" data-spot="spot5" data-heat="4">
   <div class="band-rank">5</div>
   <h3>Wynwood</h3>
   <p class="band-city">Miami</p>
-  <p class="band-heat">Heat: 3/5 <span class="heat-dots">★★★☆☆</span></p>
-  <p class="band-reason">Red Dot and Spectrum fairs at Mana Wynwood, murals, Museum of Graffiti.</p>
-  <p class="band-peak">Peak: 11pm–2am</p>
-  <p class="band-close">Closes: 2–3am</p>
+  <p class="band-heat">Heat: 4/5 <span class="heat-dots">★★★★☆</span></p>
+  <p class="band-reason">Sable WhoMadeWho 9pm-3am $83, Upside 9pm-3am, La Otra Guy J 10pm $35</p>
+  <p class="band-peak">Peak: 11pm-2am</p>
+  <p class="band-close">Closes: 3am</p>
   <p class="band-long">Long-trip $20+: NO</p>
   <span class="data-note" data-note="spot5"></span>
   <div class="band-links">
@@ -248,161 +246,161 @@ footer{padding:20px 6vw;color:#cfe3ff}
 
 <article class="band band-amber" data-spot="spot6" data-heat="3">
   <div class="band-rank">6</div>
-  <h3>FLL Airport</h3>
-  <p class="band-city">Fort Lauderdale</p>
-  <p class="band-heat">Heat: 3/5 <span class="heat-dots">★★★☆☆</span></p>
-  <p class="band-reason">Arrivals 11–11:30pm, post-midnight bank 12:30–2am, long runs north.</p>
-  <p class="band-peak">Peak: 11–11:30pm and 12:30–2am</p>
-  <p class="band-close">Closes: bank ends 2am</p>
-  <p class="band-long">Long-trip $20+: YES</p>
-  <span class="data-note" data-note="spot6"></span>
-  <div class="band-links">
-    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.07266,-80.13956" target="_blank" rel="noopener">Google Maps</a>
-    <a href="https://waze.com/ul?ll=26.07266,-80.13956&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
-  </div>
-</article>
-
-<article class="band band-amber" data-spot="spot7" data-heat="3">
-  <div class="band-rank">7</div>
-  <h3>South Beach Ocean Dr</h3>
+  <h3>South Beach — Ocean Dr / Collins Ave</h3>
   <p class="band-city">Miami Beach</p>
   <p class="band-heat">Heat: 3/5 <span class="heat-dots">★★★☆☆</span></p>
-  <p class="band-reason">Mango's Ladies Night to 5am</p>
-  <p class="band-peak">Peak: 11pm–3am</p>
+  <p class="band-reason">Queen Volkoder 11:30pm-3:30am $30, Do Not Sit to 5am, Shelborne Chromeo to midnight</p>
+  <p class="band-peak">Peak: 11:30pm-3am</p>
   <p class="band-close">Closes: 5am</p>
   <p class="band-long">Long-trip $20+: NO</p>
-  <span class="data-note" data-note="spot7"></span>
+  <span class="data-note" data-note="spot6"></span>
   <div class="band-links">
     <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.77941,-80.13116" target="_blank" rel="noopener">Google Maps</a>
     <a href="https://waze.com/ul?ll=25.77941,-80.13116&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
   </div>
 </article>
 
-<article class="band band-amber" data-spot="spot8" data-heat="3">
-  <div class="band-rank">8</div>
-  <h3>Little River Studios</h3>
+<article class="band band-amber" data-spot="spot7" data-heat="3">
+  <div class="band-rank">7</div>
+  <h3>MIA Airport</h3>
   <p class="band-city">Miami</p>
   <p class="band-heat">Heat: 3/5 <span class="heat-dots">★★★☆☆</span></p>
-  <p class="band-reason">Guy Gerber Rumors, 8pm, $73. Warm 11pm–3am.</p>
-  <p class="band-peak">Peak: 11pm–3am</p>
-  <p class="band-close">Closes: 3am</p>
+  <p class="band-reason">21 arrivals 11pm-3am, banks 11:16pm-12:57am, last passenger 2:50am</p>
+  <p class="band-peak">Peak: 11:15pm-1am</p>
+  <p class="band-close">Closes: Airport 24h</p>
+  <p class="band-long">Long-trip $20+: YES</p>
+  <span class="data-note" data-note="spot7"></span>
+  <div class="band-links">
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.795,-80.27912" target="_blank" rel="noopener">Google Maps</a>
+    <a href="https://waze.com/ul?ll=25.795,-80.27912&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+  </div>
+</article>
+
+<article class="band band-amber" data-spot="spot8" data-heat="3">
+  <div class="band-rank">8</div>
+  <h3>FLL Airport</h3>
+  <p class="band-city">Fort Lauderdale</p>
+  <p class="band-heat">Heat: 3/5 <span class="heat-dots">★★★☆☆</span></p>
+  <p class="band-reason">14 arrivals 11:01-11:58pm, last passenger 12:49am, dead after 1am</p>
+  <p class="band-peak">Peak: 11-11:58pm</p>
+  <p class="band-close">Closes: Dead after 1am</p>
   <p class="band-long">Long-trip $20+: YES</p>
   <span class="data-note" data-note="spot8"></span>
   <div class="band-links">
-    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.83997,-80.19017" target="_blank" rel="noopener">Google Maps</a>
-    <a href="https://waze.com/ul?ll=25.83997,-80.19017&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.07266,-80.13956" target="_blank" rel="noopener">Google Maps</a>
+    <a href="https://waze.com/ul?ll=26.07266,-80.13956&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
   </div>
 </article>
 
 <article class="band band-grey" data-spot="spot9" data-heat="2">
   <div class="band-rank">9</div>
-  <h3>Watsco Center</h3>
-  <p class="band-city">Coral Gables</p>
-  <p class="band-heat">Heat: 2/5 <span class="heat-dots">★★☆☆☆</span></p>
-  <p class="band-reason">Miami Hurricanes vs Alabama, tip 9:15pm, egress only about 11:15–11:45pm.</p>
-  <p class="band-peak">Peak: 11:15–11:45pm</p>
-  <p class="band-close">Closes: 11:30pm</p>
-  <p class="band-long">Long-trip $20+: NO</p>
-  <span class="data-note" data-note="spot9"></span>
-  <div class="band-links">
-    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.71430,-80.27858" target="_blank" rel="noopener">Google Maps</a>
-    <a href="https://waze.com/ul?ll=25.71430,-80.27858&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
-  </div>
-</article>
-
-<article class="band band-grey" data-spot="spot10" data-heat="2">
-  <div class="band-rank">10</div>
   <h3>Clematis Street</h3>
   <p class="band-city">West Palm Beach</p>
   <p class="band-heat">Heat: 2/5 <span class="heat-dots">★★☆☆☆</span></p>
-  <p class="band-reason">Bars to 3am. Kravis Dave Koz 7:30–9:30pm ended.</p>
-  <p class="band-peak">Peak: 11pm–2am</p>
+  <p class="band-reason">Tree lighting 6-10pm, bar spillover to 3am, best north option</p>
+  <p class="band-peak">Peak: 11pm-1am</p>
   <p class="band-close">Closes: 3am</p>
   <p class="band-long">Long-trip $20+: NO</p>
-  <span class="data-note" data-note="spot10"></span>
+  <span class="data-note" data-note="spot9"></span>
   <div class="band-links">
     <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.71418,-80.05453" target="_blank" rel="noopener">Google Maps</a>
     <a href="https://waze.com/ul?ll=26.71418,-80.05453&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
   </div>
 </article>
 
-<article class="band band-grey" data-spot="spot11" data-heat="2">
-  <div class="band-rank">11</div>
-  <h3>Atlantic Avenue</h3>
-  <p class="band-city">Delray Beach</p>
+<article class="band band-grey" data-spot="spot10" data-heat="2">
+  <div class="band-rank">10</div>
+  <h3>ZeyZey / Little River</h3>
+  <p class="band-city">Miami</p>
   <p class="band-heat">Heat: 2/5 <span class="heat-dots">★★☆☆☆</span></p>
-  <p class="band-reason">Bars to 2am, Wine Room Ladies Night. Funky Biscuit Boca, Johnny Sansone 8pm, $65, nearby.</p>
-  <p class="band-peak">Peak: 11pm–1am</p>
-  <p class="band-close">Closes: 2am</p>
+  <p class="band-reason">ZeyZey Rochelle Jordan 8pm-3am from about $41, Little River Francis Mercier 8pm from about $65</p>
+  <p class="band-peak">Peak: 11pm-1am</p>
+  <p class="band-close">Closes: 3am</p>
   <p class="band-long">Long-trip $20+: NO</p>
-  <span class="data-note" data-note="spot11"></span>
+  <span class="data-note" data-note="spot10"></span>
   <div class="band-links">
-    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.46193,-80.06892" target="_blank" rel="noopener">Google Maps</a>
-    <a href="https://waze.com/ul?ll=26.46193,-80.06892&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.8235,-80.189" target="_blank" rel="noopener">Google Maps</a>
+    <a href="https://waze.com/ul?ll=25.8235,-80.189&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
   </div>
 </article>
 
-<article class="band band-grey" data-spot="spot12" data-heat="2">
-  <div class="band-rank">12</div>
+<article class="band band-grey" data-spot="spot11" data-heat="2">
+  <div class="band-rank">11</div>
   <h3>Las Olas Boulevard</h3>
   <p class="band-city">Fort Lauderdale</p>
   <p class="band-heat">Heat: 2/5 <span class="heat-dots">★★☆☆☆</span></p>
-  <p class="band-reason">Bars to 2am, O Lounge 8pm–2am. Broward Center Hot Sardines 7:45pm, $115, ended.</p>
-  <p class="band-peak">Peak: 11pm–1am</p>
+  <p class="band-reason">American Social DJ to 2am, moderate, fades midnight-1am</p>
+  <p class="band-peak">Peak: 10pm-midnight</p>
   <p class="band-close">Closes: 2am</p>
   <p class="band-long">Long-trip $20+: NO</p>
-  <span class="data-note" data-note="spot12"></span>
+  <span class="data-note" data-note="spot11"></span>
   <div class="band-links">
     <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.11819,-80.14178" target="_blank" rel="noopener">Google Maps</a>
     <a href="https://waze.com/ul?ll=26.11819,-80.14178&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
   </div>
 </article>
 
+<article class="band band-grey" data-spot="spot12" data-heat="2">
+  <div class="band-rank">12</div>
+  <h3>Hialeah Park</h3>
+  <p class="band-city">Hialeah</p>
+  <p class="band-heat">Heat: 2/5 <span class="heat-dots">★★☆☆☆</span></p>
+  <p class="band-reason">III Points Latin Mafia ends about 11pm, egress only</p>
+  <p class="band-peak">Peak: 11-11:30pm</p>
+  <p class="band-close">Closes: About 11pm</p>
+  <p class="band-long">Long-trip $20+: NO</p>
+  <span class="data-note" data-note="spot12"></span>
+  <div class="band-links">
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.9787,-80.2668" target="_blank" rel="noopener">Google Maps</a>
+    <a href="https://waze.com/ul?ll=25.9787,-80.2668&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+  </div>
+</article>
+
 <section class="dead-list">
   <h2>Dead — skip tonight</h2>
-  <article class="band band-dead" data-spot="dead1">
+<article class="band band-dead" data-spot="dead1">
     <h3>PBI Airport</h3>
-    <p class="band-reason">Terminal/runway closed 11pm–6am</p>
+    <p class="band-reason">Zero arrivals after 11pm, last flight 8:34pm</p>
     <div class="band-links">
-      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.69080,-80.08756" target="_blank" rel="noopener">Google Maps</a>
-      <a href="https://waze.com/ul?ll=26.69080,-80.08756&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.6908,-80.08756" target="_blank" rel="noopener">Google Maps</a>
+      <a href="https://waze.com/ul?ll=26.6908,-80.08756&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
     </div>
   </article>
-  <article class="band band-dead" data-spot="dead2">
-    <h3>Mizner Park Boca</h3>
-    <p class="band-reason">Done 9–10pm</p>
+<article class="band band-dead" data-spot="dead2">
+    <h3>Mizner Park</h3>
+    <p class="band-reason">Dead tonight, Holiday Pops is Saturday</p>
     <div class="band-links">
       <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.35435,-80.08577" target="_blank" rel="noopener">Google Maps</a>
       <a href="https://waze.com/ul?ll=26.35435,-80.08577&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
     </div>
   </article>
-  <article class="band band-dead" data-spot="dead3">
-    <h3>Boca Parade route</h3>
-    <p class="band-reason">Parade 7:30–9pm, roads closed until about 11pm.</p>
+<article class="band band-dead" data-spot="dead3">
+    <h3>Delray Atlantic Ave</h3>
+    <p class="band-reason">Thin Thursday, no anchor, tree lighting was Dec 1</p>
     <div class="band-links">
-      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.35143,-80.08377" target="_blank" rel="noopener">Google Maps</a>
-      <a href="https://waze.com/ul?ll=26.35143,-80.08377&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.46193,-80.06892" target="_blank" rel="noopener">Google Maps</a>
+      <a href="https://waze.com/ul?ll=26.46193,-80.06892&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
     </div>
   </article>
-  <article class="band band-dead" data-spot="dead4">
+<article class="band band-dead" data-spot="dead4">
     <h3>Hollywood Boardwalk</h3>
-    <p class="band-reason">Done midnight–1am, club closed Wed</p>
+    <p class="band-reason">Bandshell ends 9pm, bars close 10-11pm</p>
     <div class="band-links">
       <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.01339,-80.11573" target="_blank" rel="noopener">Google Maps</a>
       <a href="https://waze.com/ul?ll=26.01339,-80.11573&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
     </div>
   </article>
-  <article class="band band-dead" data-spot="dead6">
-    <h3>MIA Airport</h3>
-    <p class="band-reason">Quiet 11pm–2:40am, do not stage.</p>
+<article class="band band-dead" data-spot="dead6">
+    <h3>Faena Beach</h3>
+    <p class="band-reason">Installations close 9pm, no late club tonight</p>
     <div class="band-links">
-      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.79500,-80.27912" target="_blank" rel="noopener">Google Maps</a>
-      <a href="https://waze.com/ul?ll=25.79500,-80.27912&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.80741,-80.12334" target="_blank" rel="noopener">Google Maps</a>
+      <a href="https://waze.com/ul?ll=25.80741,-80.12334&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
     </div>
   </article>
-  <article class="band band-dead" data-spot="dead5">
+<article class="band band-dead" data-spot="dead5">
     <h3>Brickell</h3>
-    <p class="band-reason">Lounges winding down midnight–2am</p>
+    <p class="band-reason">No headliner confirmed tonight, lounges to 2am</p>
     <div class="band-links">
       <a href="https://www.google.com/maps/dir/?api=1&amp;destination=25.76328,-80.19093" target="_blank" rel="noopener">Google Maps</a>
       <a href="https://waze.com/ul?ll=25.76328,-80.19093&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
@@ -411,46 +409,46 @@ footer{padding:20px 6vw;color:#cfe3ff}
 </section>
 
 <footer>
-<p><strong>No live surge data exists.</strong> Heat 1-5 is a proxy from verified ticketed events, closing times, and flight banks for Wed Dec 2 2026, not a surge reading. No Heat, no Panthers, no Inter Miami game tonight. Weather: warm and humid, 78F, feels 83F. No rain tonight, rain chance 2% after 10 PM.</p>
+<p><strong>No live surge data exists.</strong> Heat 1-5 is a proxy from verified ticketed events, closing times, and flight banks for Thu Dec 3 2026, not a surge reading. Heat vs Wizards 7:30pm, egress about 10-10:30pm, just before the window. No Panthers, no Inter Miami game tonight. Weather: warm and humid, 80F, feels 86F. Breezy east wind, gusts to 21 mph on the beach. Rain chance 2-4% at 11pm.</p>
 <p>Map: real OpenStreetMap tiles via Leaflet (no API key), drawn over a street map built into this file, so it looks like a real map even with no tiles. Tap a circle for directions.</p>
-<p>Also in Miami (not ranked separately): ZeyZey — SG Lewis 7 PM, $38, with LP Giobbi.</p>
+<p>Also in Miami (not ranked separately): Jolene Sound Room — Afterjam with Jamback, 10pm-4am, from $17.</p>
 </footer>
 <script>
 var ZONES = {
-  spot1: {rank:1, name:"Downtown Miami 11th St — Club Space + E11EVEN", city:"Miami", lat:25.78473, lng:-80.19337, heat:5, radius_m:1000, reason:"Club Space Beltools 11pm through Thursday afternoon, $36. E11EVEN with Diplo, 11pm", peak:"2-5 AM", close:"Thursday afternoon; E11EVEN 24h", longTrip:true},
-  spot2: {rank:2, name:"LIV Nightclub — Fontainebleau", city:"Miami Beach", lat:25.81792, lng:-80.12235, heat:5, radius_m:850, reason:"John Summit, doors 11:30pm, tickets from $179. Queen, MILA, Mynt, Clevelander same zone", peak:"1-4 AM, busy 11:30pm-5am", close:"5am, egress 4-5am", longTrip:true},
-  spot3: {rank:3, name:"Factory Town", city:"Miami", lat:25.81746, lng:-80.2579, heat:4, radius_m:700, reason:"Factory Basel 10pm-6am, five stages, $58, no on-site parking", peak:"10pm-6am", close:"6am, egress 3-6am", longTrip:true},
-  spot4: {rank:4, name:"Faena Beach", city:"Miami Beach", lat:25.80741, lng:-80.12334, heat:4, radius_m:650, reason:"Major Lazer 6-11pm, egress 11pm-midnight only", peak:"11pm-midnight", close:"Event ends 11pm", longTrip:true},
-  spot5: {rank:5, name:"Wynwood", city:"Miami", lat:25.79822, lng:-80.20184, heat:3, radius_m:550, reason:"Red Dot and Spectrum fairs at Mana Wynwood, murals, Museum of Graffiti", peak:"11pm-2am", close:"2-3am", longTrip:false},
-  spot6: {rank:6, name:"FLL Airport", city:"Fort Lauderdale", lat:26.07266, lng:-80.13956, heat:3, radius_m:500, reason:"Arrivals 11-11:30pm, post-midnight bank 12:30-2am, long runs north", peak:"11-11:30pm and 12:30-2am", close:"Bank ends 2am", longTrip:true},
-  spot7: {rank:7, name:"South Beach — Ocean Dr / Collins Ave", city:"Miami Beach", lat:25.77941, lng:-80.13116, heat:3, radius_m:500, reason:"Mango's Ladies Night to 5am, Voodoo Wet Wednesday, Clevelander House of R&Basel", peak:"11pm-3am", close:"5am", longTrip:false},
-  spot8: {rank:8, name:"Little River Studios", city:"Miami", lat:25.83997, lng:-80.19017, heat:3, radius_m:550, reason:"Guy Gerber Rumors, 8pm, $73, warm 11pm-3am", peak:"11pm-3am", close:"3am", longTrip:true},
-  spot9: {rank:9, name:"Watsco Center", city:"Coral Gables", lat:25.7143, lng:-80.27858, heat:2, radius_m:380, reason:"Miami Hurricanes vs Alabama, tip 9:15pm, egress only about 11:15-11:45pm", peak:"11:15-11:45pm", close:"Event ends ~11:45pm", longTrip:false},
-  spot10: {rank:10, name:"Clematis Street", city:"West Palm Beach", lat:26.71418, lng:-80.05453, heat:2, radius_m:400, reason:"Bars to 3am. Kravis Dave Koz 7:30-9:30pm ended", peak:"11pm-2am", close:"3am Wed", longTrip:false},
-  spot11: {rank:11, name:"Atlantic Avenue", city:"Delray Beach", lat:26.46193, lng:-80.06892, heat:2, radius_m:380, reason:"Bars to 2am, Wine Room Ladies Night. Funky Biscuit Boca, Johnny Sansone 8pm, $65, nearby", peak:"11pm-1am", close:"2am", longTrip:false},
-  spot12: {rank:12, name:"Las Olas Boulevard", city:"Fort Lauderdale", lat:26.11819, lng:-80.14178, heat:2, radius_m:350, reason:"Bars to 2am, O Lounge 8pm-2am. Broward Center Hot Sardines 7:45pm, $115, ended", peak:"11pm-1am", close:"2am", longTrip:false}
+  spot1: {rank:1, name:"Downtown Miami 11th St — Club Space + E11EVEN + Ground + Floyd", city:"Miami", lat:25.78473, lng:-80.19337, heat:5, radius_m:1000, reason:"Space Paradise Jamie Jones 11pm to Fri 8pm, from $30. E11EVEN with T.I., Ground salute b2b HAAi to 7am, Floyd from $25", peak:"11pm-8am+", close:"Space Fri 8pm; E11EVEN 24h", longTrip:true},
+  spot2: {rank:2, name:"Hard Rock Stadium", city:"Miami Gardens", lat:25.958, lng:-80.2389, heat:5, radius_m:850, reason:"Usher & Chris Brown, about 65,000, show ends about 11pm, egress 11pm-midnight", peak:"11pm-midnight", close:"Done about midnight", longTrip:true},
+  spot3: {rank:3, name:"LIV Nightclub — Fontainebleau", city:"Miami Beach", lat:25.81792, lng:-80.12235, heat:5, radius_m:700, reason:"Prospa, doors 11:30pm, GA from $90, to 5am", peak:"1-4am, egress 4:30-5am", close:"5am", longTrip:true},
+  spot4: {rank:4, name:"Factory Town", city:"Miami", lat:25.81746, lng:-80.2579, heat:4, radius_m:650, reason:"Factory Basel, Diplo b2b BLOND:ISH, 10pm-6am, from $70, no on-site parking", peak:"10pm-6am", close:"6am, egress 4-6am", longTrip:true},
+  spot5: {rank:5, name:"Wynwood", city:"Miami", lat:25.79822, lng:-80.20184, heat:4, radius_m:550, reason:"Sable WhoMadeWho 9pm-3am $83, Upside 9pm-3am, La Otra Guy J 10pm $35", peak:"11pm-2am", close:"3am", longTrip:false},
+  spot6: {rank:6, name:"South Beach — Ocean Dr / Collins Ave", city:"Miami Beach", lat:25.77941, lng:-80.13116, heat:3, radius_m:500, reason:"Queen Volkoder 11:30pm-3:30am $30, Do Not Sit to 5am, Shelborne Chromeo to midnight", peak:"11:30pm-3am", close:"5am", longTrip:false},
+  spot7: {rank:7, name:"MIA Airport", city:"Miami", lat:25.795, lng:-80.27912, heat:3, radius_m:500, reason:"21 arrivals 11pm-3am, banks 11:16pm-12:57am, last passenger 2:50am", peak:"11:15pm-1am", close:"Airport 24h", longTrip:true},
+  spot8: {rank:8, name:"FLL Airport", city:"Fort Lauderdale", lat:26.07266, lng:-80.13956, heat:3, radius_m:500, reason:"14 arrivals 11:01-11:58pm, last passenger 12:49am, dead after 1am", peak:"11-11:58pm", close:"Dead after 1am", longTrip:true},
+  spot9: {rank:9, name:"Clematis Street", city:"West Palm Beach", lat:26.71418, lng:-80.05453, heat:2, radius_m:400, reason:"Tree lighting 6-10pm, bar spillover to 3am, best north option", peak:"11pm-1am", close:"3am", longTrip:false},
+  spot10: {rank:10, name:"ZeyZey / Little River", city:"Miami", lat:25.8235, lng:-80.189, heat:2, radius_m:380, reason:"ZeyZey Rochelle Jordan 8pm-3am from about $41, Little River Francis Mercier 8pm from about $65", peak:"11pm-1am", close:"3am", longTrip:false},
+  spot11: {rank:11, name:"Las Olas Boulevard", city:"Fort Lauderdale", lat:26.11819, lng:-80.14178, heat:2, radius_m:380, reason:"American Social DJ to 2am, moderate, fades midnight-1am", peak:"10pm-midnight", close:"2am", longTrip:false},
+  spot12: {rank:12, name:"Hialeah Park", city:"Hialeah", lat:25.9787, lng:-80.2668, heat:2, radius_m:350, reason:"III Points Latin Mafia ends about 11pm, egress only", peak:"11-11:30pm", close:"About 11pm", longTrip:false}
 };
 var DEAD = [
-  {key:"dead1", name:"PBI Airport", lat:26.6908, lng:-80.08756, why:"Terminal/runway closed 11pm-6am"},
-  {key:"dead2", name:"Mizner Park", lat:26.35435, lng:-80.08577, why:"Done 9-10pm"},
-  {key:"dead3", name:"Boca Parade route", lat:26.35143, lng:-80.08377, why:"Parade 7:30-9pm, roads closed until about 11pm"},
-  {key:"dead4", name:"Hollywood Boardwalk", lat:26.01339, lng:-80.11573, why:"Done midnight-1am, club closed Wed"},
-  {key:"dead5", name:"Brickell", lat:25.76328, lng:-80.19093, why:"Lounges winding down midnight-2am"},
-  {key:"dead6", name:"MIA Airport", lat:25.795, lng:-80.27912, why:"Quiet 11pm-2:40am, do not stage"}
+  {key:"dead1", name:"PBI Airport", lat:26.6908, lng:-80.08756, why:"Zero arrivals after 11pm, last flight 8:34pm"},
+  {key:"dead2", name:"Mizner Park", lat:26.35435, lng:-80.08577, why:"Dead tonight, Holiday Pops is Saturday"},
+  {key:"dead3", name:"Delray Atlantic Ave", lat:26.46193, lng:-80.06892, why:"Thin Thursday, no anchor, tree lighting was Dec 1"},
+  {key:"dead4", name:"Hollywood Boardwalk", lat:26.01339, lng:-80.11573, why:"Bandshell ends 9pm, bars close 10-11pm"},
+  {key:"dead5", name:"Brickell", lat:25.76328, lng:-80.19093, why:"No headliner confirmed tonight, lounges to 2am"},
+  {key:"dead6", name:"Faena Beach", lat:25.80741, lng:-80.12334, why:"Installations close 9pm, no late club tonight"}
 ];
 var NOTES = {
-  spot1: {t11:"PEAK STARTING - Beltools 11pm, $36, clubs filling.", t12:"BUILDING - peak coming 2-5am.", t2:"PEAK 2-5 AM - Club Space at peak."},
-  spot2: {t11:"DOORS 11:30 - John Summit, tickets from $179.", t12:"BUILDING - peak 1-4am coming.", t2:"PEAK 1-4 AM - LIV at peak."},
-  spot3: {t11:"PEAK - Factory Basel 10pm-6am, $58, five stages.", t12:"PEAK - Factory Town still peaking.", t2:"PEAK - Factory Town still peaking, egress 3-6am."},
-  spot4: {t11:"EGRESS BURST - Faena Beach letting out now.", t12:"DEAD - move to Space / LIV.", t2:"DEAD - nothing left here."},
-  spot5: {t11:"WARM - Red Dot / Spectrum fairs at Mana Wynwood.", t12:"PEAK - Wynwood at peak 11pm-2am.", t2:"CLOSING SURGE - Wynwood closing at 2am."},
-  spot6: {t11:"ARRIVALS 11-11:30pm - FLL arrivals landing.", t12:"BANK STARTING 12:30am - post-midnight bank coming.", t2:"BANK PEAK 12:30-2am - FLL bank at peak, long runs north."},
-  spot7: {t11:"WARM - South Beach warming up.", t12:"PEAK - South Beach at peak.", t2:"PEAK to 5am - South Beach still peaking."},
-  spot8: {t11:"WARM - Little River, Guy Gerber Rumors $73.", t12:"WARM - Little River warm 11pm-3am.", t2:"WARM - Little River warm to 3am."},
-  spot9: {t11:"EGRESS 11:15-11:45 - Watsco letting out now.", t12:"DEAD - Watsco done.", t2:"DEAD - Watsco done."},
-  spot10: {t11:"WARM - Clematis bars to 3am, Kravis ended 9:30pm.", t12:"WARM - Clematis still warm.", t2:"STILL OPEN to 3am - Clematis still open."},
-  spot11: {t11:"WARM thin - Delray bars to 2am, Funky Biscuit $65 nearby.", t12:"COLD - Delray cold at midnight.", t2:"CLOSED - Delray closed at 2am."},
-  spot12: {t11:"WARM thin - Las Olas bars to 2am, Hot Sardines $115 ended.", t12:"COLD - Las Olas cold at midnight.", t2:"CLOSED - Las Olas closed at 2am."},
+  spot1: {t11:"PEAK STARTING - Jamie Jones 11pm, $30, Terrace filling.", t12:"BUILDING - peak coming 2-5am.", t2:"PEAK 2-5 AM - Space at peak, runs to Fri 8pm."},
+  spot2: {t11:"EGRESS BURST - Usher & Chris Brown letting out now, 65k crowd.", t12:"FADING - stadium done, move downtown.", t2:"DEAD - stadium done hours ago."},
+  spot3: {t11:"DOORS 11:30 - Prospa, not peak yet.", t12:"BUILDING - peak 1-4am coming.", t2:"PEAK 1-4 AM - LIV at peak, egress 4:30-5am."},
+  spot4: {t11:"PEAK - Factory Basel 10pm-6am, Diplo b2b BLOND:ISH.", t12:"PEAK - Factory Town still peaking.", t2:"PEAK - Factory Town still peaking, egress 4-6am."},
+  spot5: {t11:"WARM - Sable WhoMadeWho 9pm-3am, Upside to 3am.", t12:"PEAK - Wynwood at peak 11pm-2am.", t2:"CLOSING SURGE - Wynwood closing at 3am."},
+  spot6: {t11:"WARM - Queen Volkoder 11:30pm, Do Not Sit to 5am.", t12:"PEAK - South Beach at peak.", t2:"PEAK to 5am - South Beach still peaking."},
+  spot7: {t11:"BANK 11:16pm-12:57am - MIA arrivals landing.", t12:"BANK PEAK - 11 flights 12:02-12:57am.", t2:"THIN TAIL - last pax 2:50am, then quiet."},
+  spot8: {t11:"BANK PEAK - 14 arrivals 11:01-11:58pm.", t12:"LAST BANK - final arrivals to 12:49am.", t2:"DEAD - FLL done, nothing until 5am."},
+  spot9: {t11:"SPILLOVER - tree lighting ended 10pm, bars to 3am.", t12:"WARM - Clematis still warm.", t2:"STILL OPEN to 3am - Clematis still open."},
+  spot10: {t11:"WARM - ZeyZey Rochelle Jordan to 3am.", t12:"WARM - ZeyZey warm to 3am.", t2:"WARM - ZeyZey warm to 3am."},
+  spot11: {t11:"WARM thin - Las Olas bars to 2am, DJ at American Social.", t12:"COLD - Las Olas cold at midnight.", t2:"CLOSED - Las Olas closed at 2am."},
+  spot12: {t11:"EGRESS 11-11:30pm - III Points letting out now.", t12:"DEAD - Hialeah Park done.", t2:"DEAD - Hialeah Park done."}
 };
 var HEAT = {5:"#ff2d2d",4:"#ff7a00",3:"#ffc400",2:"#d9c25a"};
 var LEAFLET_ZONES = {};
