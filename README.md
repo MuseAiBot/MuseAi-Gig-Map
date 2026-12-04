@@ -1,6 +1,11 @@
 ![MuseAi Gig Map](https://capsule-render.vercel.app/api?type=waving&color=0:ff2d2d,100:ff7a18&height=180&section=header&text=MuseAi%20Gig%20Map&fontSize=48&fontColor=ffffff)
 
 # MuseAi Gig Map
+> Rideshare Gig Map - South Florida night tracker for Lyft + Uber, long trips $20+. #1 Downtown Miami 11th St, Club Space + E11EVEN. Live map with 12 ranked zones, dead zones, 11pm / midnight / 2am + Long-Trip lens.
+
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 
 Rideshare Gig Map — South Florida night tracker for Lyft + Uber. Long trips $20 and up only. Home base: Boynton Beach, FL.
 
