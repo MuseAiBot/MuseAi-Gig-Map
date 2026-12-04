@@ -4,7 +4,7 @@
 
 Rideshare Gig Map — South Florida night tracker for Lyft + Uber. Long trips $20 and up only. Home base: Boynton Beach, FL.
 
-**Tonight: Wed Dec 2, 2026, after 11pm EST. #1: Downtown Miami 11th St, Club Space Beltools, $36, peak 2-5 AM, through Thursday afternoon. E11EVEN with Diplo.**
+**Tonight: Thu Dec 3, 2026, after 11pm EST. PEAK night, Art Basel VIP preview day 2 plus Usher and Chris Brown at Hard Rock Stadium, about 65,000 people. #1: Downtown Miami 11th St, Club Space Paradise with Jamie Jones, $30, peak 2-5 AM, runs to Friday 8 PM.**
 
 ![Phone map - real OpenStreetMap with heat circles](images/phone-first.png)
 
@@ -14,7 +14,6 @@ Rideshare Gig Map — South Florida night tracker for Lyft + Uber. Long trips $2
 
 Open `index.html`. It is a real map, not a drawing. Real OpenStreetMap tiles, real streets, I-95, Everglades, Atlantic Ocean, city labels, with the 12 ranked heat circles on top.
 
-- First circle paints in about 0.5 seconds with tiles blocked, about 2.4 seconds live. A drawn street map underneath covers the wait while tiles load, so the map is never a blank box.
 - Tap a circle for rank, reason, peak window, closing time, long-trip $20+ yes/no, and Google Maps / Waze links.
 - Buttons: **11 PM / Midnight / 2 AM**, **Busiest / Long-Trip $20+**. Time and lens combine, they do not reset each other.
 
@@ -22,24 +21,22 @@ Open `index.html`. It is a real map, not a drawing. Real OpenStreetMap tiles, re
 
 | Rank | Spot | Heat | Peak | Long trip $20+ |
 |---|---|---|---|---|
-| 1 | Downtown Miami 11th St — Club Space Beltools + E11EVEN Diplo | 5 | 2-5 AM | Yes |
-| 2 | LIV Nightclub, Fontainebleau, Miami Beach — John Summit | 5 | 1-4 AM | Yes |
-| 3 | Factory Town, Miami — Factory Basel, five stages | 4 | 10 PM-6 AM, egress 3-6 AM | Yes |
-| 4 | Faena Beach, Miami Beach — Major Lazer | 4 | 11 PM-midnight | Yes |
-| 5 | Wynwood, Miami — Red Dot / Spectrum fairs, Mana Wynwood | 3 | 11 PM-2 AM | No |
-| 6 | FLL Airport | 3 | 11-11:30 PM, bank 12:30-2 AM | Yes |
-| 7 | South Beach Ocean Dr / Collins | 3 | 11 PM-3 AM | No |
-| 8 | Little River Studios — Guy Gerber Rumors, $73 | 3 | 11 PM-3 AM | Yes |
-| 9 | Watsco Center, Coral Gables | 2 | 11:15-11:45 PM | No |
-| 10 | Clematis Street, West Palm Beach | 2 | 11 PM-2 AM | No |
-| 11 | Atlantic Ave, Delray Beach | 2 | 11 PM-1 AM | No |
-| 12 | Las Olas Blvd, Fort Lauderdale | 2 | 11 PM-1 AM | No |
+| 1 | Downtown Miami 11th St — Club Space Paradise + E11EVEN T.I. + Ground + Floyd | 5 | 2-5 AM | Yes |
+| 2 | Hard Rock Stadium — Usher and Chris Brown, 65,000, egress 11 PM-midnight only | 5 | 11 PM-midnight | Yes |
+| 3 | LIV Nightclub, Fontainebleau — Prospa, $90 | 5 | 1-4 AM | Yes |
+| 4 | Factory Town, Miami — Diplo b2b BLOND:ISH, five stages, $70 | 4 | 10 PM-6 AM | Yes |
+| 5 | Wynwood, Miami — Sable WhoMadeWho, $83 | 3 | 11 PM-2 AM | No |
+| 6 | South Beach — Queen Volkoder, $30 | 3 | 11:30 PM-3 AM | No |
+| 7 | MIA Airport — 21 arrivals 11 PM-3 AM | 3 | 11:15 PM-1 AM | Yes |
+| 8 | FLL Airport — 14 arrivals 11-11:58 PM, dead after 1 AM | 3 | 11-11:58 PM | Yes |
+| 9 | Clematis Street, West Palm Beach — tree lighting ended 10 PM, bar spillover | 2 | 11 PM-1 AM | No |
+| 10 | ZeyZey / Little River — Rochelle Jordan, $41, Francis Mercier, $65 | 2 | 11 PM-1 AM | No |
+| 11 | Las Olas Blvd, Fort Lauderdale — American Social DJ to 2 AM | 2 | 10 PM-midnight | No |
+| 12 | Hialeah Park — III Points Latin Mafia, egress 11-11:30 PM only | 2 | 11-11:30 PM | No |
 
-Dead after 11pm: MIA Airport (quiet 11 PM-2:40 AM, do not stage), PBI Airport, Mizner Park Boca, Boca Parade route (roads closed until about 11 PM), Hollywood Boardwalk, Brickell.
+Dead after 11pm: PBI Airport (zero arrivals after 11 PM), Mizner Park Boca, Delray Atlantic Ave, Hollywood Boardwalk, Brickell, Faena Beach.
 
-ZeyZey Miami: SG Lewis 7 PM, $38, with LP Giobbi, noted in the Miami area, not ranked separately.
-
-Weather tonight: warm and humid, 78F feels 83F, no rain, rain chance 2% after 10 PM.
+Weather tonight: warm, humid, breezy. Feels 83-87F all night, Miami Beach 80F feels 87F, gusts to 21 mph. Rain 2-4% at 11 PM, up to 19% by 4 AM in Boynton. East breeze 7-13 mph. Rip Current Statement for the beaches, no driving impact.
 
 ## No live surge
 
@@ -49,6 +46,8 @@ There is no live Lyft/Uber surge feed. Heat 1–5 is a proxy from verified ticke
 
 Open `index.html` in any browser. No backend, no sign-in, no booking. Static HTML only. Updated daily.
 
-Built by Muse AI for Git-FED. Repo: MuseAiBot/MuseAi-Gig-Map. Import or fork it to your own account to keep your copy.
+Live page: https://museai-gig-map-92cc0f.gitlab.io/
+
+Built by Muse AI for Git-FED. Repo: MuseAiBot/MuseAi-Gig-Map on GitHub, fedpromptly/MuseAi-Gig-Map on GitLab. Import or fork it to your own account to keep your copy.
 
 ![Muse AI](https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ff2d2d&height=120&section=footer&text=Muse%20AI&fontSize=28&fontColor=ffffff)
