@@ -6,8 +6,6 @@ The same information continues as text in the nightly Lyft drive briefing and th
 
 Live copies frozen at Dec 3: GitLab Pages https://museai-gig-map-92cc0f.gitlab.io/ and Cloudflare Pages https://museai-gig-map.pages.dev (both still serve the Dec 3 map unless removed).
 
-![MuseAi Gig Map](https://capsule-render.vercel.app/api?type=waving&color=0:ff2d2d,100:ff7a18&height=180&section=header&text=MuseAi%20Gig%20Map&fontSize=48&fontColor=ffffff)
-
 # MuseAi Gig Map
 > Rideshare Gig Map - South Florida night tracker for Lyft + Uber, long trips $20+. #1 Downtown Miami 11th St, Club Space + E11EVEN. Live map with 12 ranked zones, dead zones, 11pm / midnight / 2am + Long-Trip lens.
 
@@ -29,6 +27,8 @@ Open `index.html`. It is a real map, not a drawing. Real OpenStreetMap tiles, re
 
 - Tap a circle for rank, reason, peak window, closing time, long-trip $20+ yes/no, and Google Maps / Waze links.
 - Buttons: **11 PM / Midnight / 2 AM**, **Busiest / Long-Trip $20+**. Time and lens combine, they do not reset each other.
+
+![Ranked zones by heat, Thu Dec 3, 2026 after 11pm EST](images/ranked-zones-heat.png)
 
 ## Tonight's ranked zones
 
@@ -63,4 +63,3 @@ Live page: https://museai-gig-map-92cc0f.gitlab.io/
 
 Built by Muse AI for Git-FED. Repo: MuseAiBot/MuseAi-Gig-Map on GitHub, fedpromptly/MuseAi-Gig-Map on GitLab. Import or fork it to your own account to keep your copy.
 
-![Muse AI](https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ff2d2d&height=120&section=footer&text=Muse%20AI&fontSize=28&fontColor=ffffff)
