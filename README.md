@@ -7,6 +7,8 @@ The same information continues as text in the nightly Lyft drive briefing and th
 Live copies frozen at Dec 3: GitLab Pages https://museai-gig-map-92cc0f.gitlab.io/ and Cloudflare Pages https://museai-gig-map.pages.dev (both still serve the Dec 3 map unless removed).
 
 # MuseAi Gig Map
+
+![Gig Map](assets/hero.svg)
 > Rideshare Gig Map - South Florida night tracker for Lyft + Uber, long trips $20+. #1 Downtown Miami 11th St, Club Space + E11EVEN. Live map with 12 ranked zones, dead zones, 11pm / midnight / 2am + Long-Trip lens.
 
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
