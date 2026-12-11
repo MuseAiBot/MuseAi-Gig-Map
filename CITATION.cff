@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Gig-Map
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Rideshare Gig Map - South Florida night tracker for Lyft + Uber, long trips $20+. #1 Downtown Miami 11th St, Club Space + E11EVEN. Live map with 12 ranked zones, dead zones, 11pm / midnight / 2am + Lo"
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Gig-Map"
+url: "https://museaibot.github.io/MuseAi-Gig-Map/"
+license: MIT
+keywords:
+  - gig
+  - map
+  - muse-ai
+  - museaibot
